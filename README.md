@@ -42,6 +42,7 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [ai-agents-python-labs](https://github.com/Omar-Koryakin/ai-agents-python-labs) | 17 AI agent labs with local models and n8n |
 | [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
 | [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
+| [awesome-quality-engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering) | 90 checked free resources for quality engineers: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T |
 
 ### What I teach
 
