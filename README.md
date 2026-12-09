@@ -15,15 +15,14 @@ Every course I make starts from a real problem, the kind I deal with at work, an
 
 This GitHub is where I share the free parts: 166 practice labs with solutions, 136 cheat sheets, a data analyst roadmap and free online tools, so you can practise even if you never buy anything.
 
-### Free tools (no sign-up, run in your browser)
+### 32 free tools (no sign-up, run in your browser)
 
-| Tool | What it does |
+| Area | Tools |
 |---|---|
-| [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html) | Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements |
-| [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html) | Worst case and RSS gap for a chain of dimensions |
-| [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html) | 10 exercises with instant answer checks |
-| [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html) | 15 questions: are you ready for a data analyst job? |
-| [Compound interest](https://omar-koryakin.github.io/tools/compound-interest-calculator.html) and [loan](https://omar-koryakin.github.io/tools/loan-calculator.html) calculators | Savings growth and loan payments, year by year |
+| **Quality and engineering** | [Cpk](https://omar-koryakin.github.io/tools/cpk-calculator.html) · [Tolerance stack-up](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html) · [True position (GD&T)](https://omar-koryakin.github.io/tools/true-position-calculator.html) · [Control chart (I-MR)](https://omar-koryakin.github.io/tools/control-chart-calculator.html) · [OEE](https://omar-koryakin.github.io/tools/oee-calculator.html) · [Six Sigma level](https://omar-koryakin.github.io/tools/sigma-level-calculator.html) · [Unit converter](https://omar-koryakin.github.io/tools/engineering-unit-converter.html) · [Ohm's law](https://omar-koryakin.github.io/tools/ohms-law-calculator.html) · [Resistor colour code](https://omar-koryakin.github.io/tools/resistor-color-code-calculator.html) |
+| **Statistics** | [Standard deviation](https://omar-koryakin.github.io/tools/standard-deviation-calculator.html) · [Normal distribution](https://omar-koryakin.github.io/tools/normal-distribution-calculator.html) · [Sample size](https://omar-koryakin.github.io/tools/sample-size-calculator.html) · [A/B test](https://omar-koryakin.github.io/tools/ab-test-calculator.html) · [t-test](https://omar-koryakin.github.io/tools/t-test-calculator.html) · [Confidence interval](https://omar-koryakin.github.io/tools/confidence-interval-calculator.html) · [Linear regression](https://omar-koryakin.github.io/tools/linear-regression-calculator.html) |
+| **Data and SQL** | [SQL practice](https://omar-koryakin.github.io/tools/sql-practice.html) · [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html) · [JSON to CSV](https://omar-koryakin.github.io/tools/json-to-csv-converter.html) · [CSV to SQL](https://omar-koryakin.github.io/tools/csv-to-sql-converter.html) · [Quadratic equation solver](https://omar-koryakin.github.io/tools/quadratic-equation-solver.html) |
+| **Money and business** | [Compound interest](https://omar-koryakin.github.io/tools/compound-interest-calculator.html) · [Loan](https://omar-koryakin.github.io/tools/loan-calculator.html) · [Credit card payoff](https://omar-koryakin.github.io/tools/credit-card-payoff-calculator.html) · [Savings goal](https://omar-koryakin.github.io/tools/savings-goal-calculator.html) · [Inflation](https://omar-koryakin.github.io/tools/inflation-calculator.html) · [Percentage](https://omar-koryakin.github.io/tools/percentage-calculator.html) · [Margin and markup](https://omar-koryakin.github.io/tools/margin-markup-calculator.html) · [Break-even](https://omar-koryakin.github.io/tools/break-even-calculator.html) · [ROI](https://omar-koryakin.github.io/tools/roi-calculator.html) · [CAGR](https://omar-koryakin.github.io/tools/cagr-calculator.html) · [NPV and IRR](https://omar-koryakin.github.io/tools/npv-irr-calculator.html) |
 
 ### Free practice material
 
