@@ -15,6 +15,10 @@ Every course I make starts from a real problem, the kind I deal with at work, an
 
 This GitHub is where I share the free parts: 166 practice labs with solutions, 136 cheat sheets, a data analyst roadmap and free online tools, so you can practise even if you never buy anything.
 
+### Not sure where to start?
+
+[8 learning paths](https://omar-koryakin.github.io/learning-paths.html): data analyst, Python and AI automation, manufacturing quality, SOLIDWORKS, engineering, maths, money and Microsoft 365. Three courses in order, plus the free tools that go with them.
+
 ### 32 free tools (no sign-up, run in your browser)
 
 | Area | Tools |
