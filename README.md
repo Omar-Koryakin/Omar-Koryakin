@@ -17,7 +17,7 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 
 ### Not sure where to start?
 
-[8 learning paths](https://omar-koryakin.github.io/learning-paths.html): data analyst, Python and AI automation, manufacturing quality, SOLIDWORKS, engineering, maths, money and Microsoft 365. Three courses in order, plus the free tools that go with them.
+[9 learning paths](https://omar-koryakin.github.io/learning-paths.html): data analyst, Python and AI automation, manufacturing quality, SOLIDWORKS, mechanical design, engineering, maths, money and Microsoft 365. Three courses in order, plus the free tools that go with them.
 
 ### 40 free tools (no sign-up, run in your browser)
 
