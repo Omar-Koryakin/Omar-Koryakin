@@ -1,16 +1,77 @@
-## Hi there 👋
+![Omar Koryakin: learn by doing real work](banner.png)
 
-<!--
-**Omar-Koryakin/Omar-Koryakin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-27_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
+  <a href="https://www.youtube.com/@OmarKoryakin"><img src="https://img.shields.io/badge/YouTube-free_lessons-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.linkedin.com/in/omarkoryakin/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
 
-Here are some ideas to get you started:
+## Hi, I'm Omar Koryakin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a quality manager and engineer based in Taiwan. For more than 11 years I've designed, measured and tested precision parts for medical devices, cars and electronics. Since 2021 I've also taught online, and almost 40,000 people have learned with me on Udemy.
+
+Every course I make starts from a real problem, the kind I deal with at work, and goes one small step at a time.
+
+This GitHub is where I share the free parts: the datasets, code, exercise files and roadmaps that go with my courses, so you can practise even if you never buy anything.
+
+### What I teach
+
+**Data, Python and AI**
+
+| Course | Length |
+|---|---|
+| [Data Analyst Bootcamp: SQL, Python & Power BI, Real Projects](https://www.udemy.com/course/data-analyst-bootcamp-sql-python-power-bi-real-projects/?referralCode=BF117AEA4BF3EC14A1E9) | 98 h, 566 lessons, 16 projects |
+| [Python for Data Science and Machine Learning from Scratch](https://www.udemy.com/course/python-and-data-science/?referralCode=96288778ED4409DAC96D) | 22 h |
+| [Python for Data Analysis & Automation: Zero to Real Projects](https://www.udemy.com/course/python-for-data-analysis-automation-zero-to-real-projects/?referralCode=D6820F719D8C4D7B1A5C) | 21 h |
+| [AI Agents & Agentic AI with Python, Ollama & n8n](https://www.udemy.com/course/ai-agents-with-python-ollama-n8n-free-local-automation/?referralCode=3CFFC396868F9AE22ECE) | 20.5 h |
+| [Statistics & Probability for Data Science & Business](https://www.udemy.com/course/statistics-probability-from-zero-real-life-examples/?referralCode=B4E03C5D83E52D935283) | 9.5 h |
+| [Calculus for Machine Learning & AI: Gradients to Diffusion](https://www.udemy.com/course/calculus-for-machine-learning-ai-gradients-to-diffusion/?referralCode=D9E7730D2961B6833489) | 10 h |
+
+**Engineering and manufacturing**
+
+| Course | Length |
+|---|---|
+| [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778) | 22 h |
+| [GD&T Mastery: Geometric Dimensioning & Tolerancing](https://www.udemy.com/course/gdt-mastery-geometric-dimensioning-tolerancing/?referralCode=6366457666A4D5135B28) | 1.5 h |
+| [Geometric Dimensioning and Tolerancing GD&T for Engineering](https://www.udemy.com/course/geometric-dimensioning-and-tolerancing-gdt-mastery/?referralCode=6DB56D770C3FAAAB648D) | 1 h |
+| [Metrology for Professionals: Precision in Manufacturing](https://www.udemy.com/course/metrology-for-professionals-precision-in-manufacturing/?referralCode=4A83EEA2304A4C4B6311) | 2.5 h |
+| [SOLIDWORKS for Beginners: Complete Step-by-Step Guide](https://www.udemy.com/course/solidworks-course-for-beginners/?referralCode=E53820F770F8E4C6C1B5) | 5.5 h |
+| [SOLIDWORKS by Doing: 16 Short 3D Modeling Projects](https://www.udemy.com/course/intensive-solidworks-training-learn-by-doing/?referralCode=1F80073ECE6551207DE7) | 2 h |
+| [SOLIDWORKS Flow Simulation: CFD by Solving Real Problems](https://www.udemy.com/course/solidworks-particle-study-documentation/?referralCode=4A687D999FED60F0CD52) | 3.5 h |
+| [Aerospace Systems: Fixed-Wing Aircraft Aerodynamics](https://www.udemy.com/course/aerospace-systems-fixed-wing-aircraft-aerodynamics/?referralCode=BD8EE62930E7F5A0E22B) | 1.5 h |
+| [Basic Electricity & Electrical Engineering for Beginners](https://www.udemy.com/course/basic-electricity-electronics-for-beginners-from-zero/?referralCode=9DAFA81E84C97B6026E6) | 13 h |
+| [Physics for Beginners: Motion, Forces & Energy from Zero](https://www.udemy.com/course/physics-for-beginners-motion-forces-energy-from-zero/?referralCode=6C1D758C79C34F503949) | 12.5 h |
+
+**Maths**
+
+| Course | Length |
+|---|---|
+| [Complete Algebra Masterclass 2026: Zero to Pre-Calculus](https://www.udemy.com/course/complete-algebra-masterclass-2026-zero-to-pre-calculus/?referralCode=45D8FAD6F487DF9E49DC) | 37 h |
+| [Complete Calculus Masterclass 2026: Calculus 1 and 2](https://www.udemy.com/course/complete-calculus-masterclass/?referralCode=78EA97225EBC446E24E0) | 16 h |
+| [Quadratic Equations and Complex Numbers: Algebra Starter](https://www.udemy.com/course/algebra-masterclass-2026-zero-to-pre-calculus-demo-only/?referralCode=1E88EC631DD847345B6F) | 1.5 h, free |
+| [Calculus Limits and Continuity: A Visual Starter Course](https://www.udemy.com/course/calculus-masterclass-2026-demo-only/?referralCode=3E6607C0CB98DA609838) | 2 h, free |
+
+**Money, business and office**
+
+| Course | Length |
+|---|---|
+| [Accounting from Zero: Why Debits and Credits Actually Work](https://www.udemy.com/course/accounting-from-zero-why-debits-and-credits-actually-work/?referralCode=FDAF2F5EA2D1652D6FC3) | 12.5 h |
+| [Personal Finance from Zero: Budget, Save, Borrow & Invest](https://www.udemy.com/course/personal-finance-from-zero-budget-save-borrow-invest/?referralCode=E6B97F8B4C6889779C47) | 22 h |
+| [Business Math: Make Confident Decisions with Numbers](https://www.udemy.com/course/business-math-make-confident-decisions-with-numbers/?referralCode=C428A034B0D0A18829A5) | 3.5 h |
+| [Trading 2026: Technical Analysis for Stocks, Forex & Crypto](https://www.udemy.com/course/trading-2026-from-candlesticks-to-a-profitable-system/?referralCode=6146E9D8AD8AB965A607) | 20.5 h |
+| [Microsoft 365 Copilot: Outlook, Excel, Teams and Word](https://www.udemy.com/course/microsoft-copilot-outlook/?referralCode=CEBFDCEF2877FCFA0EC9) | 1.5 h |
+| [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90) | 2.5 h |
+| [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686) | 7.5 h |
+
+### Free material (coming here)
+
+- Data Analyst Bootcamp: the full practice database, SQL and Python solutions, and the Power BI project files
+- A data analyst roadmap: what to learn, in what order, with free resources
+- Python for Data Science: the notebooks and datasets
+- AI Agents: the Python agents and the n8n workflows
+
+### Where else to find me
+
+- [All my courses on Udemy](https://www.udemy.com/user/omarkoryakin/)
+- [YouTube](https://www.youtube.com/@OmarKoryakin): free lessons
+- [LinkedIn](https://www.linkedin.com/in/omarkoryakin/)
