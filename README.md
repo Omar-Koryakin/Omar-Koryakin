@@ -43,6 +43,8 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
 | [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
 | [awesome-quality-engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering) | 90 checked free resources for quality engineers: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T |
+| [qualitykit](https://github.com/Omar-Koryakin/qualitykit) | Tested Python functions for quality engineers: Cpk, control charts, Western Electric rules, Gage R&R, uncertainty, OEE |
+| [n8n-quality-workflows](https://github.com/Omar-Koryakin/n8n-quality-workflows) | n8n workflows: SPC alerts, complaint to 8D D2, email triage, with a local AI model |
 
 ### What I teach
 
