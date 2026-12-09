@@ -1,6 +1,7 @@
 ![Omar Koryakin: learn by doing real work](banner.png)
 
 <p align="left">
+  <a href="https://omar-koryakin.github.io"><img src="https://img.shields.io/badge/Website-free_tools-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-27_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
   <a href="https://www.youtube.com/@OmarKoryakin"><img src="https://img.shields.io/badge/YouTube-free_lessons-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/omarkoryakin/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -12,7 +13,7 @@ I'm a quality manager and engineer based in Taiwan. For more than 11 years I've 
 
 Every course I make starts from a real problem, the kind I deal with at work, and goes one small step at a time.
 
-This GitHub is where I share the free parts: the datasets, code, exercise files and roadmaps that go with my courses, so you can practise even if you never buy anything.
+This GitHub is where I share the free parts: 166 practice labs with solutions, 136 cheat sheets, a data analyst roadmap and free online tools, so you can practise even if you never buy anything.
 
 ### What I teach
 
@@ -63,15 +64,30 @@ This GitHub is where I share the free parts: the datasets, code, exercise files 
 | [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90) | 2.5 h |
 | [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686) | 7.5 h |
 
-### Free material (coming here)
+### Free tools (no sign-up, run in your browser)
 
-- Data Analyst Bootcamp: the full practice database, SQL and Python solutions, and the Power BI project files
-- A data analyst roadmap: what to learn, in what order, with free resources
-- Python for Data Science: the notebooks and datasets
-- AI Agents: the Python agents and the n8n workflows
+| Tool | What it does |
+|---|---|
+| [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html) | Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements |
+| [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html) | Worst case and RSS gap for a chain of dimensions |
+| [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html) | 10 exercises with instant answer checks |
+| [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html) | 15 questions: are you ready for a data analyst job? |
+| [Compound interest](https://omar-koryakin.github.io/tools/compound-interest-calculator.html) and [loan](https://omar-koryakin.github.io/tools/loan-calculator.html) calculators | Savings growth and loan payments, year by year |
+
+### Free practice material
+
+| Repository | What's inside |
+|---|---|
+| [data-analyst-practice-labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs) | 50 labs with solutions: SQL, pandas, statistics, A/B tests, reporting |
+| [python-data-science-labs](https://github.com/Omar-Koryakin/python-data-science-labs) | 80 labs with solutions: NumPy, pandas, charts, machine learning |
+| [python-automation-labs](https://github.com/Omar-Koryakin/python-automation-labs) | 19 beginner Python labs with solutions |
+| [ai-agents-python-labs](https://github.com/Omar-Koryakin/ai-agents-python-labs) | 17 AI agent labs with local models and n8n |
+| [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
+| [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
 
 ### Where else to find me
 
+- [My website: free tools](https://omar-koryakin.github.io)
 - [All my courses on Udemy](https://www.udemy.com/user/omarkoryakin/)
 - [YouTube](https://www.youtube.com/@OmarKoryakin): free lessons
 - [LinkedIn](https://www.linkedin.com/in/omarkoryakin/)
