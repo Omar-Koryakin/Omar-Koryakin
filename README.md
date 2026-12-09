@@ -19,6 +19,10 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 
 [9 learning paths](https://omar-koryakin.github.io/learning-paths.html): data analyst, Python and AI automation, manufacturing quality, SOLIDWORKS, mechanical design, engineering, maths, money and Microsoft 365. Three courses in order, plus the free tools that go with them.
 
+### Free Excel templates for quality engineers
+
+[FMEA, Gage R&R, I-MR control chart, Cp/Cpk, Pareto and an 8D report with 5 Why](https://omar-koryakin.github.io/templates.html). The same layouts I use at work. Plain formulas, no macros, each one opens with a worked example.
+
 ### 40 free tools (no sign-up, run in your browser)
 
 | Area | Tools |
