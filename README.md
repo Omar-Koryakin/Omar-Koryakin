@@ -15,6 +15,27 @@ Every course I make starts from a real problem, the kind I deal with at work, an
 
 This GitHub is where I share the free parts: 166 practice labs with solutions, 136 cheat sheets, a data analyst roadmap and free online tools, so you can practise even if you never buy anything.
 
+### Free tools (no sign-up, run in your browser)
+
+| Tool | What it does |
+|---|---|
+| [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html) | Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements |
+| [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html) | Worst case and RSS gap for a chain of dimensions |
+| [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html) | 10 exercises with instant answer checks |
+| [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html) | 15 questions: are you ready for a data analyst job? |
+| [Compound interest](https://omar-koryakin.github.io/tools/compound-interest-calculator.html) and [loan](https://omar-koryakin.github.io/tools/loan-calculator.html) calculators | Savings growth and loan payments, year by year |
+
+### Free practice material
+
+| Repository | What's inside |
+|---|---|
+| [data-analyst-practice-labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs) | 50 labs with solutions: SQL, pandas, statistics, A/B tests, reporting |
+| [python-data-science-labs](https://github.com/Omar-Koryakin/python-data-science-labs) | 80 labs with solutions: NumPy, pandas, charts, machine learning |
+| [python-automation-labs](https://github.com/Omar-Koryakin/python-automation-labs) | 19 beginner Python labs with solutions |
+| [ai-agents-python-labs](https://github.com/Omar-Koryakin/ai-agents-python-labs) | 17 AI agent labs with local models and n8n |
+| [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
+| [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
+
 ### What I teach
 
 **Data, Python and AI**
@@ -63,27 +84,6 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [Microsoft 365 Copilot: Outlook, Excel, Teams and Word](https://www.udemy.com/course/microsoft-copilot-outlook/?referralCode=CEBFDCEF2877FCFA0EC9) | 1.5 h |
 | [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90) | 2.5 h |
 | [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686) | 7.5 h |
-
-### Free tools (no sign-up, run in your browser)
-
-| Tool | What it does |
-|---|---|
-| [Cpk calculator](https://omar-koryakin.github.io/tools/cpk-calculator.html) | Cp, Cpk, Pp, Ppk and ppm out of spec from your measurements |
-| [Tolerance stack-up calculator](https://omar-koryakin.github.io/tools/tolerance-stack-up-calculator.html) | Worst case and RSS gap for a chain of dimensions |
-| [SQL practice online](https://omar-koryakin.github.io/tools/sql-practice.html) | 10 exercises with instant answer checks |
-| [Data analyst skills test](https://omar-koryakin.github.io/tools/data-analyst-skills-test.html) | 15 questions: are you ready for a data analyst job? |
-| [Compound interest](https://omar-koryakin.github.io/tools/compound-interest-calculator.html) and [loan](https://omar-koryakin.github.io/tools/loan-calculator.html) calculators | Savings growth and loan payments, year by year |
-
-### Free practice material
-
-| Repository | What's inside |
-|---|---|
-| [data-analyst-practice-labs](https://github.com/Omar-Koryakin/data-analyst-practice-labs) | 50 labs with solutions: SQL, pandas, statistics, A/B tests, reporting |
-| [python-data-science-labs](https://github.com/Omar-Koryakin/python-data-science-labs) | 80 labs with solutions: NumPy, pandas, charts, machine learning |
-| [python-automation-labs](https://github.com/Omar-Koryakin/python-automation-labs) | 19 beginner Python labs with solutions |
-| [ai-agents-python-labs](https://github.com/Omar-Koryakin/ai-agents-python-labs) | 17 AI agent labs with local models and n8n |
-| [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
-| [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
 
 ### Where else to find me
 
