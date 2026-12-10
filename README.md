@@ -5,6 +5,8 @@
   <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-27_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
   <a href="https://www.youtube.com/@OmarKoryakin"><img src="https://img.shields.io/badge/YouTube-free_lessons-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/omarkoryakin/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/omarkoryakin"><img src="https://img.shields.io/badge/Kaggle-dataset_%26_notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://pypi.org/project/qualitykit/"><img src="https://img.shields.io/badge/PyPI-qualitykit-3775A9?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI"></a>
 </p>
 
 ## Hi, I'm Omar Koryakin
@@ -43,7 +45,7 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [free-cheat-sheets](https://github.com/Omar-Koryakin/free-cheat-sheets) | 136 cheat sheets in 19 subjects, PDF and text |
 | [data-analyst-roadmap](https://github.com/Omar-Koryakin/data-analyst-roadmap) | The order to learn it all, with free practice for every step |
 | [awesome-quality-engineering](https://github.com/Omar-Koryakin/awesome-quality-engineering) | 90 checked free resources for quality engineers: SPC, Cpk, MSA, FMEA, 8D, APQP, ISO 9001, lean, GD&T |
-| [qualitykit](https://github.com/Omar-Koryakin/qualitykit) | Tested Python functions for quality engineers: Cpk, control charts, Western Electric rules, Gage R&R, uncertainty, OEE |
+| [qualitykit](https://github.com/Omar-Koryakin/qualitykit) | `pip install qualitykit` ([PyPI](https://pypi.org/project/qualitykit/)): tested Python functions for quality engineers: Cpk, control charts, Western Electric rules, Gage R&R, uncertainty, OEE |
 | [n8n-quality-workflows](https://github.com/Omar-Koryakin/n8n-quality-workflows) | n8n workflows: SPC alerts, complaint to 8D D2, email triage, with a local AI model |
 
 ### What I teach
@@ -101,3 +103,5 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 - [All my courses on Udemy](https://www.udemy.com/user/omarkoryakin/)
 - [YouTube](https://www.youtube.com/@OmarKoryakin): free lessons
 - [LinkedIn](https://www.linkedin.com/in/omarkoryakin/)
+- [Kaggle](https://www.kaggle.com/omarkoryakin): a free manufacturing dataset with SPC, Cpk and SQL notebooks
+- [PyPI](https://pypi.org/project/qualitykit/): `pip install qualitykit`
