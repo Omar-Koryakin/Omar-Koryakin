@@ -71,7 +71,7 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 
 | Course | Length |
 |---|---|
-| [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778) | 22 h |
+| [Semiconductor Manufacturing: From Sand to Tested Chip](https://www.udemy.com/course/semiconductor-manufacturing-from-sand-to-tested-chip/?referralCode=79B34773848851FFC778) | 18 h |
 | [GD&T Mastery: Geometric Dimensioning & Tolerancing](https://www.udemy.com/course/gdt-mastery-geometric-dimensioning-tolerancing/?referralCode=6366457666A4D5135B28) | 1.5 h |
 | [Geometric Dimensioning and Tolerancing GD&T for Engineering](https://www.udemy.com/course/geometric-dimensioning-and-tolerancing-gdt-mastery/?referralCode=6DB56D770C3FAAAB648D) | 1 h |
 | [Metrology for Professionals: Precision in Manufacturing](https://www.udemy.com/course/metrology-for-professionals-precision-in-manufacturing/?referralCode=4A83EEA2304A4C4B6311) | 2.5 h |
