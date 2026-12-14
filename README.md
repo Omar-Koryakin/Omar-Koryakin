@@ -11,7 +11,7 @@
 
 ## Hi, I'm Omar Koryakin
 
-I'm a quality manager and engineer based in Taiwan. For more than 11 years I've designed, measured and tested precision parts for medical devices, cars and electronics. Since 2021 I've also taught online, and almost 40,000 people have learned with me on Udemy.
+I'm a quality manager and engineer based in Taiwan. For more than 11 years I've designed, measured and tested precision parts for medical devices, cars and electronics. Since 2021 I've also taught online, and tens of thousands of people have learned with me on Udemy.
 
 Every course I make starts from a real problem, the kind I deal with at work, and goes one small step at a time.
 
