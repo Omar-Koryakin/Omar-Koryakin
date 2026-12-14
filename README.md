@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://omar-koryakin.github.io"><img src="https://img.shields.io/badge/Website-free_tools-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-38_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
+  <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
   <a href="https://www.youtube.com/@OmarKoryakin"><img src="https://img.shields.io/badge/YouTube-free_lessons-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/omarkoryakin/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.kaggle.com/omarkoryakin"><img src="https://img.shields.io/badge/Kaggle-dataset_%26_notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
