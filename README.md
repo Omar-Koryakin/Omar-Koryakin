@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://omar-koryakin.github.io"><img src="https://img.shields.io/badge/Website-free_tools-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-27_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
+  <a href="https://www.udemy.com/user/omarkoryakin/"><img src="https://img.shields.io/badge/Udemy-38_courses-A435F0?style=for-the-badge&logo=udemy&logoColor=white" alt="Udemy"></a>
   <a href="https://www.youtube.com/@OmarKoryakin"><img src="https://img.shields.io/badge/YouTube-free_lessons-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/omarkoryakin/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.kaggle.com/omarkoryakin"><img src="https://img.shields.io/badge/Kaggle-dataset_%26_notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
@@ -60,6 +60,11 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [AI Agents & Agentic AI with Python, Ollama & n8n](https://www.udemy.com/course/ai-agents-with-python-ollama-n8n-free-local-automation/?referralCode=3CFFC396868F9AE22ECE) | 20.5 h |
 | [Statistics & Probability for Data Science & Business](https://www.udemy.com/course/statistics-probability-from-zero-real-life-examples/?referralCode=B4E03C5D83E52D935283) | 9.5 h |
 | [Calculus for Machine Learning & AI: Gradients to Diffusion](https://www.udemy.com/course/calculus-for-machine-learning-ai-gradients-to-diffusion/?referralCode=D9E7730D2961B6833489) | 10 h |
+| [SQL for Beginners: Your First Queries in PostgreSQL](https://www.udemy.com/course/sql-for-beginners-your-first-queries-in-postgresql/?referralCode=E7343C48A5DDEAB9FA8C) | 2 h, free |
+| [Statistics Basics: Averages, Median and Honest Charts](https://www.udemy.com/course/statistics-basics-averages-median-and-honest-charts/?referralCode=258CE24DEF8C19D47C91) | 2 h, free |
+| [Python for Absolute Beginners: Your First Notebook](https://www.udemy.com/course/python-for-absolute-beginners-your-first-notebook/?referralCode=CDAF6C8CA72A170AB99C) | 2 h, free |
+| [Run AI Models on Your PC: Python and Ollama for Beginners](https://www.udemy.com/course/run-ai-models-on-your-pc-python-and-ollama-for-beginners/?referralCode=6ADB7824522C1206844A) | 2 h, free |
+| [Derivatives and the Chain Rule for Machine Learning](https://www.udemy.com/course/derivatives-and-the-chain-rule-for-machine-learning/?referralCode=A1C9CB2AEF6B870A9F4D) | 2 h, free |
 
 **Engineering and manufacturing**
 
@@ -75,6 +80,9 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [Aerospace Systems: Fixed-Wing Aircraft Aerodynamics](https://www.udemy.com/course/aerospace-systems-fixed-wing-aircraft-aerodynamics/?referralCode=BD8EE62930E7F5A0E22B) | 1.5 h |
 | [Basic Electricity & Electrical Engineering for Beginners](https://www.udemy.com/course/basic-electricity-electronics-for-beginners-from-zero/?referralCode=9DAFA81E84C97B6026E6) | 13 h |
 | [Physics for Beginners: Motion, Forces & Energy from Zero](https://www.udemy.com/course/physics-for-beginners-motion-forces-energy-from-zero/?referralCode=6C1D758C79C34F503949) | 12.5 h |
+| [How Silicon Is Made: From Quartz to Pure Polysilicon](https://www.udemy.com/course/how-silicon-is-made-from-quartz-to-pure-polysilicon/?referralCode=CBAC9716438F91433FDD) | 2 h, free |
+| [Electricity Basics: Charge, Current and Voltage from Zero](https://www.udemy.com/course/electricity-basics-charge-current-and-voltage-from-zero/?referralCode=053D66F89815DD37757E) | 2 h, free |
+| [Physics Basics: Units, Big Numbers and Motion from Zero](https://www.udemy.com/course/physics-basics-units-big-numbers-and-motion-from-zero/?referralCode=4F34E4D6379527B0AE79) | 2 h, free |
 
 **Maths**
 
@@ -96,6 +104,9 @@ This GitHub is where I share the free parts: 166 practice labs with solutions, 1
 | [Microsoft 365 Copilot: Outlook, Excel, Teams and Word](https://www.udemy.com/course/microsoft-copilot-outlook/?referralCode=CEBFDCEF2877FCFA0EC9) | 1.5 h |
 | [Master Microsoft Planner: From Basics to Premium](https://www.udemy.com/course/planner-microsoft/?referralCode=F3EEB360408AB3A04F90) | 2.5 h |
 | [Windows 11 Complete Mastery: From Foundations to Power User](https://www.udemy.com/course/windows-11-complete-mastery-from-foundations-to-power-user/?referralCode=1649EBD96CC77AD7F686) | 7.5 h |
+| [The Accounting Equation Explained for Beginners](https://www.udemy.com/course/the-accounting-equation-explained-for-beginners/?referralCode=D85C36E0C951FFBF8205) | 2 h, free |
+| [Budgeting for Beginners: Make a Budget That Works](https://www.udemy.com/course/budgeting-for-beginners-make-a-budget-that-works/?referralCode=0370709CE25779F5CDB0) | 2 h, free |
+| [Candlestick Charts for Beginners: Read Price Like a Trader](https://www.udemy.com/course/candlestick-charts-for-beginners-read-price-like-a-trader/?referralCode=84C9D474DEDA9386135F) | 2 h, free |
 
 ### Where else to find me
 
